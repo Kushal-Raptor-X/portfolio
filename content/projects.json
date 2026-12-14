@@ -35,7 +35,7 @@
         "Deep-risk scoring via Featherless AI (DeepSeek-V3)"
       ],
       "stack": ["FastAPI", "Socket.io", "Sarvam AI", "Featherless AI", "MongoDB Atlas", "React"],
-      "links": { "live": null, "github": null, "video": null },
+      "links": { "live": null, "github": "https://github.com/Kushal-Raptor-X/ResQ-VoiceForward", "video": null },
       "linkNote": null
     },
     {

@@ -8,6 +8,9 @@ import Craft from "@/components/Craft";
 import Booking from "@/components/Booking";
 import Footer from "@/components/Footer";
 import AsciiDivider from "@/components/AsciiDivider";
+import CommissionForm from "@/components/CommissionForm";
+import AsciiTool from "@/components/AsciiTool";
+import EmailCapture from "@/components/EmailCapture";
 import {
   config,
   projects,
@@ -75,6 +78,20 @@ export default function Home() {
         </>
       )}
 
+      {features.commissionForm && features.commissionsOpen && (
+        <>
+          {divider("commission")}
+          <CommissionForm copy={craft.commissions} />
+        </>
+      )}
+
+      {features.asciiTool && (
+        <>
+          {divider("ascii")}
+          <AsciiTool copy={config.ascii} />
+        </>
+      )}
+
       {sections.booking && (
         <>
           {divider("booking")}
@@ -83,6 +100,7 @@ export default function Home() {
       )}
 
       {sections.contact && <Footer socials={visibleSocials} />}
+      {features.emailCapture && <EmailCapture copy={config.emailNote} />}
     </main>
   );
 }

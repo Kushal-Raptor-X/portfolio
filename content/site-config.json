@@ -21,7 +21,10 @@
     "starshipModel": true,
     "techMarquee": true,
     "commissionsOpen": true,
-    "asciiDividers": true
+    "asciiDividers": true,
+    "asciiTool": true,
+    "commissionForm": true,
+    "emailCapture": true
   },
   "booking": {
     "calLink": "kushal-naik"
@@ -35,6 +38,25 @@
     "ctaText": "Book a call",
     "badge": "Open to internships & commissions",
     "resumeUrl": "/Kushal_Naik_Resume.pdf"
+  },
+  "ascii": {
+    "kicker": "// ascii",
+    "title": "ASCII-fy a photo.",
+    "text": "Drop a picture. It stays in this browser and turns into text you can copy.",
+    "pickLabel": "Choose a photo",
+    "copyLabel": "Copy text",
+    "copiedLabel": "Copied",
+    "tooBig": "That file is too big. Try one under 8 MB.",
+    "unreadable": "Could not read that picture."
+  },
+  "emailNote": {
+    "title": "Not ready to book?",
+    "text": "Drop your email. This opens a draft in your mail app. The site does not keep it.",
+    "placeholder": "you@email.com",
+    "submitText": "Send",
+    "dismissLabel": "Not now",
+    "to": "kushal.coder@gmail.com",
+    "subject": "Note from the site"
   },
   "marquee": [
     "Python",

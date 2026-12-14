@@ -20,6 +20,18 @@
     "headline": "Open for commissions",
     "text": "3D renders, brand assets, merch design, promo reels — the kind of work in this gallery. Reach out with a brief.",
     "ctaText": "Commission me",
-    "ctaUrl": "mailto:kushal.coder@gmail.com?subject=Commission%20inquiry"
+    "ctaUrl": "#commission",
+    "form": {
+      "to": "kushal.coder@gmail.com",
+      "subject": "Commission inquiry",
+      "kinds": ["3D render", "Brand assets", "Merch design", "Promo reel"],
+      "pricingNote": "No rate card yet. Name a budget and I'll tell you if it fits.",
+      "nameLabel": "Name",
+      "emailLabel": "Email",
+      "kindLabel": "What you need",
+      "briefLabel": "Brief",
+      "budgetLabel": "Budget",
+      "submitText": "Send the brief"
+    }
   }
 }
