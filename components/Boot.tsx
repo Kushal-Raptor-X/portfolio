@@ -67,6 +67,7 @@ export default function Boot() {
         type="4x4"
         size={2.5}
         speed={1.1}
+        minPixelRatio={1}
         className="absolute inset-0 h-full w-full opacity-40"
       />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_60%_at_50%_40%,rgba(59,42,141,0.5),transparent_75%)]" />

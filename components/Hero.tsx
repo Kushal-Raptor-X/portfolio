@@ -161,6 +161,7 @@ export default function Hero({
           speed={1.06}
           scale={0.88}
           offsetX={-0.08}
+          minPixelRatio={1}
           className="absolute inset-0 h-full w-full"
         />
       )}

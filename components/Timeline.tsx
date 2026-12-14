@@ -1,7 +1,7 @@
 import Reveal from "./Reveal";
 import ParallaxGlow from "./ParallaxGlow";
 import TimelineLine from "./TimelineLine";
-import { timeline, achievements } from "@/lib/content";
+import { config, timeline, achievements } from "@/lib/content";
 
 export default function Timeline() {
   return (
@@ -10,10 +10,11 @@ export default function Timeline() {
       <div className="relative z-10 mx-auto max-w-7xl px-6">
         <Reveal>
           <p data-reveal className="font-mono text-xs uppercase tracking-[0.3em] text-accent">
-            {"// experience"}
+            {config.pageCopy.experienceKicker}
           </p>
           <h2 data-reveal className="mt-4 text-4xl font-medium tracking-tight text-white md:text-5xl">
-            The <span className="font-serif italic text-accent">timeline.</span>
+            {config.pageCopy.experienceLead}{" "}
+            <span className="font-serif italic text-accent">{config.pageCopy.experienceEm}</span>
           </h2>
         </Reveal>
 

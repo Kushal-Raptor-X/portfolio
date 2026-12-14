@@ -6,7 +6,7 @@ import { GrainGradient } from "@paper-design/shaders-react";
 import Reveal from "./Reveal";
 import TiltCard from "./TiltCard";
 import { useInView } from "@/lib/useInView";
-import type { GalleryItem } from "@/lib/content";
+import { config, type GalleryItem } from "@/lib/content";
 
 function GalleryVideo({ item }: { item: GalleryItem }) {
   const ref = useRef<HTMLVideoElement>(null);
@@ -134,6 +134,7 @@ export default function Craft({
           shape="corners"
           speed={0.6}
           scale={1}
+          minPixelRatio={1}
           className="absolute inset-0 h-full w-full opacity-25"
         />
       )}
@@ -141,14 +142,14 @@ export default function Craft({
       <div className="relative z-10 mx-auto max-w-7xl px-6">
         <Reveal>
           <p data-reveal className="font-mono text-xs uppercase tracking-[0.3em] text-accent">
-            {"// craft lab"}
+            {config.pageCopy.craftKicker}
           </p>
           <h2 data-reveal className="mt-4 max-w-2xl text-4xl font-medium tracking-tight text-white md:text-5xl">
-            The other half is <span className="font-serif italic text-accent">rendered.</span>
+            {config.pageCopy.craftLead}{" "}
+            <span className="font-serif italic text-accent">{config.pageCopy.craftEm}</span>
           </h2>
           <p data-reveal className="mt-4 max-w-2xl text-[16px] text-gray-400">
-            Client brand work, render-challenge entries and personal studies — all made
-            in Blender, DaVinci Resolve and Figma.
+            {config.pageCopy.craftText}
           </p>
         </Reveal>
 

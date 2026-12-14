@@ -1,4 +1,5 @@
 import Reveal from "./Reveal";
+import { config } from "@/lib/content";
 
 export default function Booking({ calLink }: { calLink: string }) {
   return (
@@ -6,14 +7,14 @@ export default function Booking({ calLink }: { calLink: string }) {
       <div className="mx-auto max-w-5xl px-6">
         <Reveal>
           <p data-reveal className="text-center font-mono text-xs uppercase tracking-[0.3em] text-accent-2">
-            {"// booking"}
+            {config.pageCopy.bookingKicker}
           </p>
           <h2 data-reveal className="mt-4 text-center text-4xl font-medium tracking-tight text-white md:text-5xl">
-            Fifteen minutes, <span className="font-serif italic text-accent-2">no agenda needed.</span>
+            {config.pageCopy.bookingLead}{" "}
+            <span className="font-serif italic text-accent-2">{config.pageCopy.bookingEm}</span>
           </h2>
           <p data-reveal className="mx-auto mt-4 max-w-xl text-center text-[16px] text-gray-400">
-            Hiring for an internship, scoping a commission, or just want to talk
-            builds — grab a slot.
+            {config.pageCopy.bookingText}
           </p>
         </Reveal>
 

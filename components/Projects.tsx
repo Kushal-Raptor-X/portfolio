@@ -6,7 +6,7 @@ import Reveal from "./Reveal";
 import TiltCard from "./TiltCard";
 import ParallaxGlow from "./ParallaxGlow";
 import { useInView } from "@/lib/useInView";
-import type { Project } from "@/lib/content";
+import { config, type Project } from "@/lib/content";
 
 function LinkPill({ href, children }: { href: string; children: React.ReactNode }) {
   return (
@@ -121,6 +121,7 @@ export default function Projects({ projects }: { projects: Project[] }) {
           shapeScale={0.1}
           speed={0.6}
           scale={1}
+          minPixelRatio={1}
           className="absolute inset-0 h-full w-full opacity-25"
         />
       )}
@@ -129,14 +130,14 @@ export default function Projects({ projects }: { projects: Project[] }) {
       <div className="relative z-10 mx-auto max-w-7xl px-6">
         <Reveal>
           <p data-reveal className="font-mono text-xs uppercase tracking-[0.3em] text-accent-2">
-            {"// projects"}
+            {config.pageCopy.projectsKicker}
           </p>
           <h2 data-reveal className="mt-4 max-w-2xl text-4xl font-medium tracking-tight text-white md:text-5xl">
-            Built under pressure, <span className="font-serif italic text-accent-2">judged on stage.</span>
+            {config.pageCopy.projectsLead}{" "}
+            <span className="font-serif italic text-accent-2">{config.pageCopy.projectsEm}</span>
           </h2>
           <p data-reveal className="mt-4 max-w-2xl text-[16px] text-gray-400">
-            Four hackathon finishes and a real-client field project — every card below
-            was demoed to judges or piloted with real users.
+            {config.pageCopy.projectsText}
           </p>
         </Reveal>
 

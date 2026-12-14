@@ -17,7 +17,7 @@ export default function About() {
             />
           </div>
           <span className="absolute -bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-white/10 bg-black/80 px-4 py-1.5 font-mono text-xs text-accent backdrop-blur-sm">
-            PR Head @ CSI VESIT
+            {about.badge}
           </span>
         </div>
 

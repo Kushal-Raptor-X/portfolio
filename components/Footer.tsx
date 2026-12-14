@@ -9,7 +9,7 @@ import {
 } from "react-icons/fa6";
 import { SiArtstation, SiLeetcode, SiHackerrank } from "react-icons/si";
 import Reveal from "./Reveal";
-import type { Social } from "@/lib/content";
+import { config, type Social } from "@/lib/content";
 
 const ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
   linkedin: FaLinkedin,
@@ -52,17 +52,18 @@ export default function Footer({ socials }: { socials: Social[] }) {
       <div className="relative z-10 mx-auto max-w-7xl px-6">
         <Reveal className="text-center">
           <h2 data-reveal className="text-4xl font-medium tracking-tight text-white md:text-6xl">
-            Got a role or a <span className="font-serif italic text-accent">brief?</span>
+            {config.pageCopy.contactLead}{" "}
+            <span className="font-serif italic text-accent">{config.pageCopy.contactEm}</span>
           </h2>
           <p data-reveal className="mx-auto mt-4 max-w-xl text-[16px] text-gray-400">
-            Open to internships, freelance builds and art commissions.
+            {config.pageCopy.contactText}
           </p>
           <div data-reveal className="mt-10 flex flex-wrap items-center justify-center gap-4">
             <a
-              href="mailto:kushal.coder@gmail.com"
+              href={socials.find((s) => s.id === "email")?.url || "mailto:kushal.coder@gmail.com"}
               className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3 text-sm font-semibold text-black transition-transform hover:scale-105"
             >
-              Email me
+              {config.pageCopy.emailCta}
             </a>
             <a
               href="#booking"

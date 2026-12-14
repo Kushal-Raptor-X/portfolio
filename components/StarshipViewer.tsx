@@ -108,22 +108,45 @@ export default function StarshipViewer({ className }: { className?: string }) {
       ro.observe(el);
 
       let visible = true;
-      const io = new IntersectionObserver(([entry]) => {
-        visible = entry.isIntersecting;
-      });
-      io.observe(el);
-
       let raf = 0;
+      let looping = false;
       const tick = () => {
+        if (!visible || document.hidden) {
+          looping = false;
+          return;
+        }
         raf = requestAnimationFrame(tick);
-        if (!visible || document.hidden) return;
         controls.update();
         renderer.render(scene, camera);
       };
-      raf = requestAnimationFrame(tick);
+      const start = () => {
+        if (looping || !visible || document.hidden) return;
+        looping = true;
+        raf = requestAnimationFrame(tick);
+      };
+      const onHide = () => {
+        if (document.hidden) {
+          cancelAnimationFrame(raf);
+          looping = false;
+        } else {
+          start();
+        }
+      };
+      const io = new IntersectionObserver(([entry]) => {
+        visible = entry.isIntersecting;
+        if (visible) start();
+        else {
+          cancelAnimationFrame(raf);
+          looping = false;
+        }
+      });
+      io.observe(el);
+      document.addEventListener("visibilitychange", onHide);
+      start();
 
       cleanup = () => {
         cancelAnimationFrame(raf);
+        document.removeEventListener("visibilitychange", onHide);
         ro.disconnect();
         io.disconnect();
         controls.dispose();

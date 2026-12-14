@@ -58,6 +58,27 @@
     "to": "kushal.coder@gmail.com",
     "subject": "Note from the site"
   },
+  "pageCopy": {
+    "projectsKicker": "// projects",
+    "projectsLead": "Built under pressure,",
+    "projectsEm": "judged on stage.",
+    "projectsText": "Four hackathon finishes and a real-client field project — every card below was demoed to judges or piloted with real users.",
+    "experienceKicker": "// experience",
+    "experienceLead": "The",
+    "experienceEm": "timeline.",
+    "craftKicker": "// craft lab",
+    "craftLead": "The other half is",
+    "craftEm": "rendered.",
+    "craftText": "Client brand work, render-challenge entries and personal studies — all made in Blender, DaVinci Resolve and Figma.",
+    "bookingKicker": "// booking",
+    "bookingLead": "Fifteen minutes,",
+    "bookingEm": "no agenda needed.",
+    "bookingText": "Hiring for an internship, scoping a commission, or just want to talk builds — grab a slot.",
+    "contactLead": "Got a role or a",
+    "contactEm": "brief?",
+    "contactText": "Open to internships, freelance builds and art commissions.",
+    "emailCta": "Email me"
+  },
   "marquee": [
     "Python",
     "Next.js",
